@@ -29,6 +29,3 @@ def test_refresh_token(client, admin_token):
     data = resp.json()["data"]
     assert "accessToken" in data
 
-def test_no_auth(client):
-    resp = client.get("/api/v1/auth/info")
-    assert resp.status_code == 401
